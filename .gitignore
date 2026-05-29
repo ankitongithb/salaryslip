@@ -1,0 +1,14 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Maven
+backend/target/
+
+# Node
+frontend/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
